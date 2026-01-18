@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+    <database>
+        <type>mysql</type>
+        <host>localhost</host>
+        <port>3306</port>
+        <name>nextup</name>
+        <user>root</user>
+        <password></password> 
+        <params>useSSL=false&amp;serverTimezone=Europe/Rome</params>
+    </database>
+</config>
